@@ -31,6 +31,7 @@
 % Float placement: never place a table/figure before the text it follows,
 % allow more of a page to be used by floats so pages are not left half empty
 \usepackage{flafter}
+\usepackage{placeins}  % \FloatBarrier keeps floats inside their section
 \renewcommand{\topfraction}{0.85}
 \renewcommand{\bottomfraction}{0.7}
 \renewcommand{\textfraction}{0.15}
@@ -265,7 +266,7 @@ The analysis applies a plant-gate-to-plant-gate system boundary centred on Stage
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=\linewidth]{fig3_system_boundary.png}
+  \includegraphics[width=\linewidth]{fig3_system_boundary.pdf}
   \caption{System boundary of the Ortviken chemical textile recycling plant (Renewcell 1 / Circulose), showing included plant operations and excluded contextual stages.}
   \label{fig:boundary}
 \end{figure}
@@ -295,6 +296,7 @@ Industrial fibre-to-fibre recycling depends on coordinated decisions across the 
 
 As Table~\ref{tab:stakeholders} illustrates, the plant operator controls chemical processing but cannot secure commercial viability alone: Ortviken depends upstream on municipalities, collectors, and sorters for clean cotton-rich feedstock, and downstream on fibre producers, brands, and regulators to create reliable demand and competitive market conditions.
 
+\FloatBarrier
 % ===========================================================================
 \authorsection{Technology and current operation}{Norman Bürli}
 % ===========================================================================
@@ -307,13 +309,11 @@ Renewcell uses a patented recycling technology. It breaks down used cotton and o
 
 \subsection{Production}
 
-The plant started operation in August 2022 \parencite{renewcell2023annual} and reached a running capacity of 46\% in June of 2023. The outflow of recycled product was increasing over the months of the year 2023. The quality was increasing from an average of 78\% in January–April to 91\% in May (82\% overall for January–May) \parencite{renewcell2023directed}.
+The plant started operation in August 2022 \parencite{renewcell2023annual} and was running at 46\% of its capacity at the end of June 2023. The outflow of recycled product was increasing over the months of the year 2023. The quality was increasing from an average of 78\% in January–April to 91\% in May (82\% overall for January–May) \parencite{renewcell2023directed}. The lower quality at the start is typical for the commissioning of a new mill: getting all machinery to run at scale and to product specification took longer than planned, and the resulting batch processing caused variations in the pulp properties \parencite{canopy_renewcell}.
 
 Capacity usage of plant Stage 1 refers to the level of usage of the month compared to the theoretical usage in Stage 1 of 5,000 t/month.
 
 \begin{table}[!htbp]
-  % Numbered "T1" as in the Word original.
-  \renewcommand{\thetable}{T1}
   \caption{Production data Renewcell plant January 2023 until the end of June 2023}
   \label{tab:production}
   \small
@@ -324,7 +324,7 @@ Capacity usage of plant Stage 1 refers to the level of usage of the month compar
     \midrule
     January–May 2023     & 7,300       & 29\%    & 6,000       & 82\%          & 5,400       & 74\% \\
     May 2023             & 2,300       & 46\%    & 2,100       & 91\%          & 2,000       & 87\% \\
-    June 2023 (forecast) & 2,200–2,400 & 44–48\% & 2,100–2,300 & $\approx$96\% & 2,200–2,400 & --   \\
+    June 2023 (forecast) & 2,200–2,400 & 44–48\% & 2,100–2,300 & $\approx$96\% & 2,200–2,400 & $\approx$100\% \\
     \bottomrule
   \end{tabular*}
 
@@ -383,6 +383,14 @@ According to Renewcell, prime CIRCULOSE pulp is of virgin quality \parencite{ren
 
 The low output (29\% of capacity) and delivery ratio of the plant in its ramp-up phase were not high enough for a sustainable business case, despite the quality increasing. Renewcell struggled to stay afloat and ultimately had to file for bankruptcy. After the takeover, the plant in Ortviken started operation again in November 2026 under the name Circulose \parencite{canopy_renewcell,circulose2026resumes}.
 
+\subsection{Environmental performance and scale}
+
+Measured environmental data for the plant are limited. Renewcell reports that 99.1\% of its energy use in 2022 was renewable and that the process water from Renewcell 1 was sent to external tertiary treatment by a third party. Because 2022 consisted of testing and irregular operation, the company states that these figures cannot be used to calculate energy or water use per tonne of pulp \parencite{renewcell2023annual}. The environmental evaluation therefore relies on the JRC life-cycle assessment of chemical recycling of cotton via pulping in general, not on measured Ortviken values \parencite{huygens2023}.
+
+For one tonne of cotton waste, the JRC finds net climate savings for chemical recycling to pulp, comparable to mechanical recycling but far below re-use. Incineration with energy recovery also gives net savings for cotton, while landfilling causes net burdens. Chemical recycling also saves water, but much less than re-use or mechanical recycling. The recycled cotton pulp replaces wood-based dissolving pulp at a ratio of 1:1, as its alpha-cellulose content (98\%) is even slightly higher than that of wood pulp (91–96\%) \parencite{huygens2023}. However, the benefit of recycling cotton is smaller than for polyester or viscose: cotton is a short-lived crop, so its CO\textsubscript{2} emissions during incineration are not counted towards global warming, and the extra impacts of collection, sorting and recycling are not always lower than those of incineration. The JRC expects recycling to perform better with a greener energy mix \parencite{huygens2023}, which speaks for the renewable energy supply at Ortviken.
+
+The plant is also small compared to the waste stream. At full Stage 1 capacity, Ortviken produces 60,000 t of pulp per year \parencite{renewcell2023directed}. This corresponds to about 0.75\% of the more than 8 Mt of post-consumer textiles that were incinerated or landfilled in the EU in 2019, and to about 2.2\% of its cotton fraction (roughly 2.7 Mt, assuming the 34\% cotton share from Section~2). It also equals about 3.3\% of the European sorting capacity of 1.8 Mt/year \parencite{huygens2023}. Since some material is lost as dust, accessories and off-spec pulp, the textile input is somewhat higher than the pulp output, so these shares are lower limits. The actual production of 7,300 t in January–May 2023 corresponds to an annual rate of about 17,500 t, or only about 0.2\% of the incinerated and landfilled amount. Even the planned Stage 2 (120,000 t/year) would treat only about 1.5\% of it. Moreover, only a part of the cotton waste meets the $\geq$95\% cotton requirement \parencite{canopy_renewcell}.
+
 \subsection{Problems with the industry}
 
 The industry of recycled textiles is struggling due to the price gap between virgin pulp and recycled pulp. So long as there are no incentives to recycle textiles and make it financially attractive, and cheap labour countries inject massive amounts of new material into the market, it is very hard for any company to build a viable business case \parencite{duhoux2021study,canopy_renewcell}.
@@ -391,13 +399,21 @@ Another issue is the requirement for high-quality feedstock. To achieve a high-q
 
 This is made even worse as the industry has moved to blended textiles, as in jeans that contain elastane. It is added for stretch and comfort, but that makes recycling of the cotton much harder, since your feedstock is now contaminated with small amounts of elastane \parencite{duhoux2021study,villar2024elastane}. So, in part the industry is also part of the problem and must change to make the whole circular economy work. And for that ultimately the consumers must change their behaviour as well, which is not an easy task.
 
+\subsection{Opportunities for improvement}
+
+On the technical side, the most direct improvement is in Loop 1. Renewcell planned additional investments of SEK 25 million in the shredding area and changes to the operating procedures to handle the dust \parencite{renewcell2023directed}. If dust contributed to the fire, as assumed in Section~5.3, better dust extraction would also reduce the fire risk. Better sorting, for example with near-infrared spectroscopy, can increase the supply of pure cotton feedstock \parencite{huygens2023}, while processes that can handle cotton–elastane blends would widen the feedstock base \parencite{villar2024elastane}.
+
+On the system side, municipalities and governments could support the aggregation and sorting of textiles to lower feedstock costs. Brands could agree on a single blend and a few supply-chain partners, so that spinners and fibre producers reach larger and cheaper production runs. Non-binding letters of interest should be turned into firm orders, and pulp that does not meet the specification during commissioning could be sold to other markets such as paper and packaging \parencite{canopy_renewcell}. The restart of Circulose after securing volume commitments from 16 brands shows that this lesson has been taken up \parencite{circulose2026resumes}. In the long term, EPR schemes and ecodesign requirements could favour garments that are easier to recycle, for example with less elastane \parencite{eu2025wfd,eu2024espr}.
+
 % ===========================================================================
 \authorsection{Conclusion}{Norman Bürli}
 % ===========================================================================
 
-All in all, the plant in Ortviken, Sundsvall, has shown a true potential of a circular textile industry but has faced many challenges. They are continuing to rework how the world treats textile waste and make a strong case for circular economy. Circulose restarted production only after locking in volume commitments from 16 fashion brands, to have a steady revenue stream and stay in business \parencite{circulose2026resumes}.
+The plant in Ortviken, Sundsvall, has shown the potential of fibre-to-fibre recycling of cotton at industrial scale, but it faced many challenges. The quantitative analysis shows that the main problem was throughput, not quality: in January–May 2023 the plant produced 7,300 t of pulp, only 29\% of its Stage 1 capacity, and delivered 74\% of it, while the prime-quality share was 82\% over the period and 91\% in May \parencite{renewcell2023directed}. Loop 1 (shredding) limited the output, while Loops 2 and 3 reached their expected capacity. Even at full capacity, the plant would treat less than 1\% of the textile waste that is incinerated or landfilled in the EU.
 
-They are pioneers and must be recognised as such. Since their business model cannot compete with the status quo, they must rely on EU regulations, such as the separate textile collection and the EPR schemes described in Section~\ref{sec:regulations}, or on a shift in consumer behaviour to remain viable in the future \parencite{euratex_epr}.
+The main lesson is that a working technology is not enough: feedstock supply, the downstream value chain and financing must be ready at the same time \parencite{canopy_renewcell}. Renewcell was one of the first companies to recycle textiles fibre-to-fibre at this scale, and those that follow can learn from its experience. Circulose restarted production only after locking in volume commitments from 16 fashion brands, to have a steady revenue stream and stay in business \parencite{circulose2026resumes}.
+
+Since the business model cannot yet compete with virgin pulp, it relies on EU regulations, such as the separate textile collection and the EPR schemes described in Section~\ref{sec:regulations}, or on a shift in consumer behaviour to remain viable in the future \parencite{euratex_epr}.
 
 \pagebreak
 % ===========================================================================
