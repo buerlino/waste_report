@@ -1,0 +1,407 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------------------
+% Preamble (compile with: tectonic main.tex)
+% ---------------------------------------------------------------------------
+\usepackage{fontspec}
+\usepackage[english]{babel}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{csquotes}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[skip=0.6\baselineskip]{parskip}  % no first-line indent, space between paragraphs
+\usepackage[backend=biber,style=numeric-comp,sorting=none,maxbibnames=99,giveninits=true,url=true,doi=true]{biblatex}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\addbibresource{references.bib}
+
+\graphicspath{{figures/}}
+\captionsetup{labelfont=bf,textfont=it,labelsep=space,justification=raggedright,singlelinecheck=false}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\emergencystretch}{2em}  % avoid lines sticking into the margin
+
+% Float placement: never place a table/figure before the text it follows,
+% allow more of a page to be used by floats so pages are not left half empty
+\usepackage{flafter}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.15}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+
+% Chapter heading with the author's name right-aligned on the same line
+\newcommand{\authorsection}[2]{\section[#1]{#1\hfill{\normalfont\normalsize\itshape #2}}}
+
+% Bold heading for the process steps in 5.3 (not a numbered subchapter)
+\newcommand{\processstep}[1]{\par\noindent\textbf{#1}\par\nopagebreak}
+
+% Marks a claim that still needs a source -- remove once it is cited
+\newcommand{\needsource}{\textsuperscript{\textcolor{red}{[source?]}}}
+
+\begin{document}
+
+% ---------------------------------------------------------------------------
+% Title page
+% ---------------------------------------------------------------------------
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+  \centering
+  \vspace*{1.5cm}
+
+  {\fontsize{32}{40}\selectfont\bfseries Renewcell textile recycling\\[0.15em] Case study\par}
+  \vspace{0.6cm}
+  {\Large Waste semester report\par}
+
+  \vspace{1.5cm}
+  \includegraphics[width=\linewidth]{title_renewcell.jpg}\par
+  \vspace{0.2cm}
+  {\raggedleft\footnotesize Image: Valmet\par}
+
+  \vfill
+
+  {\large
+  \begin{tabular}{@{}r@{\hspace{1em}}l@{}}
+    \textbf{Authors} & Norman Bürli \\
+                     & Yannik Neukom \\
+                     & Arjun Murali Ganesh \\[0.8em]
+    \textbf{Advisor} & Macarena Ruiz San Martin \\
+  \end{tabular}\par}
+
+  \vspace{1.5cm}
+  {\large December 2026\par}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+% ===========================================================================
+\authorsection{Introduction}{Norman Bürli}
+% ===========================================================================
+
+Re:NewCell AB (publ), called “Renewcell” or the “Company”, is a sustain-tech company that was founded in 2012 and filed for bankruptcy in February 2024. The Swedish-based company specialised in fibre-to-fibre textile recycling. In 2024 the company was taken over by the private equity firm Altor and now operates under the name “Circulose” \parencite{renewcell2023annual,canopy_renewcell,circulose2026resumes}.
+
+The Renewcell 1 plant in Ortviken, Sundsvall, was the first industrial-scale production line for 100\% fibre-to-fibre chemical recycling of textiles of this kind in the world. One production line has a maximum capacity of 60,000 t/year of CIRCULOSE\textregistered{} dissolving pulp from sorted textile waste. That's about 5,000 t/month \parencite{renewcell2023directed}.
+
+% ===========================================================================
+\authorsection{General Context}{Yannik Neukom}
+% ===========================================================================
+
+The textile industry operates in a linear economic system in which raw materials are extracted, processed into textile products, consumed and eventually discarded. Increasing textile consumption, accelerated fashion trends and shorter product lifetimes contribute to the growing amounts of textile waste. Although reuse and recycling systems exist, substantial quantities of discarded textiles remain outside these cycles, resulting in the loss of valuable resources and increased dependence on virgin materials \parencite{huygens2023}.
+
+Cotton cultivation requires land and water, while synthetic fibres such as polyester rely heavily on fossil-based resources. Textile manufacturing consumes energy, water and chemicals during fibre production, dyeing and finishing. When textiles are incinerated or landfilled instead of being reused or recycled, the materials are lost from the production cycle. Recovering these materials can reduce demand for virgin resources and related environmental impacts, provided the recovery processes are environmentally sustainable \parencite{huygens2023}.
+
+Textile waste originates throughout the product life cycle, including industrial production residues, unsold retail products and discarded clothing. Its mixed composition presents a management challenge. Cotton and polyester account for approximately 34\% and 29\% of the fibre composition of post-consumer textiles assessed within the European Union \parencite{huygens2023}. The increasing use of fibre blends further complicates material recovery.
+
+The European Commission's Joint Research Centre estimated that approximately 2.4 million tonnes of used and waste post-consumer textiles were collected separately within the EU-27, while more than 8 million tonnes of post-consumer textile waste were incinerated or landfilled in the year 2019. European sorting capacity was estimated at only 1.8 million tonnes annually, indicating a gap between collection and domestic processing capacity. Conventional textile recycling frequently produces secondary materials for applications outside textile fibre production, rather than returning recovered materials directly to the textile supply chain \parencite{huygens2023}.
+
+Fibre-to-fibre recycling offers an alternative by recovering textile materials to produce new fibres. Its implementation at industrial scale requires suitable feedstock, efficient processing technologies, sufficient infrastructure and reliable demand for recycled materials.
+
+This report examines Renewcell 1. The facility was developed to chemically process cellulose-rich textile waste into dissolving pulp, called CIRCULOSE. It can be used to manufacture regenerated fibres such as viscose and lyocell. The facility represents an important example of industrial fibre-to-fibre recycling \parencite{renewcell2023annual}.
+
+The bankruptcy of Renewcell was linked to the challenges associated with commercialising circular textile technologies \parencite{canopy_renewcell}. The case study provides a basis for examining the technical, environmental and economic conditions necessary for industrial-scale textile recycling.
+
+% ===========================================================================
+\authorsection{Background \& current information}{Arjun Murali Ganesh}
+% ===========================================================================
+
+Textile waste can be divided into pre- and post-consumer waste. Pre-consumer waste is generally more homogeneous, whereas post-consumer waste contains mixed fibres, accessories, finishes and contamination, complicating recovery and recycling \parencite{huygens2023,eea2024management}.
+
+\subsection{Characterisation of Textile Waste}
+
+Table~\ref{tab:characteristics} identifies the main properties determining textile recycling feasibility. Fibre composition and contamination affect process compatibility, while physical condition influences recovered-material quality.
+
+The waste-generation and collection figures in Table~\ref{tab:characteristics} indicate that substantial quantities remain outside separate collection systems; however, the collection indicators refer to different reporting years and waste categories. Effective textile waste management therefore requires characterisation of material composition, contamination and quantities before selecting appropriate recovery technologies.
+
+\begin{table}[!htbp]
+  \caption{Key textile-waste characteristics and their significance for treatment selection}
+  \label{tab:characteristics}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}L@{}}
+    \toprule
+    Characteristic & Description and significance \\
+    \midrule
+    Composition & Cotton, wool, viscose, polyester, polyamide and elastane; blends complicate separation \\
+    Physical properties & Fibre length, moisture, density and fabric construction affect processing and recovered-fibre quality \\
+    Chemical properties & Dyes, coatings, finishes and polymer composition determine treatment compatibility \\
+    Contamination & Dirt, oils, buttons, zippers and residues increase sorting and cleaning requirements \\
+    Quantity & EU-27 generated approximately 6.95 Mt in 2020 and 6.94 Mt in 2022, equivalent to approximately 16 kg/person annually \parencite{eea2024management,eea2025circularity} \\
+    Collection & Approximately 4.4 kg/person was separately collected in 2020; just under 15\% of household textile waste was separately collected in 2022 \parencite{eea2024management,eea2025circularity} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{Current Collection, Sorting, Treatment and Disposal}
+
+Textile waste is collected through municipal services, charities, retailer take-back programmes and industrial waste contractors. Sorting facilities separate reusable products, recyclable feedstock and residual materials. Manual inspection and near-infrared spectroscopy support identification, although mixed fibres, coatings and dark colours can reduce sorting accuracy \parencite{huygens2023}.
+
+The principal treatment routes are compared in Table~\ref{tab:options} (Section~\ref{sec:technologies}). Reuse retains the value of existing products, whereas recycling recovers materials for secondary applications. Residual treatment is necessary for unsuitable fractions but does not contribute to material circularity.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.75\linewidth]{fig1_collection_pathways.png}
+  \caption{Simplified pathways for the collection, sorting and management of textile waste}
+  \label{fig:collection}
+\end{figure}
+
+Figure~\ref{fig:collection} illustrates how sorting directs textiles towards reuse, recycling or residual treatment. The resulting environmental benefit depends on recovered-material quality and whether secondary products replace virgin materials. Collection performance should be evaluated through reuse rates, recycling yields and final material destinations rather than collected quantities alone \parencite{eea2024management}.
+
+\subsection{Technical and Environmental Challenges}
+
+Textile recycling faces technical limitations arising from fibre blends, contamination, additives and inconsistent feedstock quality. Mechanical processing can reduce fibre length and strength, while chemical recycling requires compatible polymer compositions and effective purification. Environmental performance must therefore be evaluated across the treatment process \parencite{huygens2023}.
+
+\begin{table}[!htbp]
+  \caption{Principal challenges in textile waste management and their implications}
+  \label{tab:challenges}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.28\linewidth}L@{}}
+    \toprule
+    Challenge & Engineering or environmental implication \\
+    \midrule
+    Mixed fibres & Complicate separation and reduce recovered-material purity \\
+    Fibre degradation & Restricts yarn quality and fibre-to-fibre recycling \\
+    Contamination & Increases cleaning, rejection and purification requirements \\
+    Resource consumption & Electricity, heat, water and chemicals influence environmental impacts \\
+    Feedstock variability & Reduces process stability and plant utilisation \\
+    Markets and traceability & Uncertain demand and export destinations complicate circularity assessment \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Table~\ref{tab:challenges} shows that technical, environmental and economic challenges are interconnected. Inadequate sorting increases contamination and processing requirements, while unstable material quality reduces recycling efficiency.
+
+Life-cycle assessment must account for energy, water, chemicals, emissions and the virgin products displaced by recovered materials. Improved identification, consistent feedstock specifications and reliable markets for secondary materials are therefore essential for environmentally and economically viable recycling.
+
+\subsection{Technologies, Alternatives and Regulatory Requirements}
+
+Textile waste treatment includes mechanical recycling, chemical recycling and complementary strategies such as prevention, repair and reuse. Polyester may undergo glycolysis or hydrolysis, while suitable cellulosic fibres can be dissolved and regenerated \parencite{huygens2023}.
+
+\subsubsection{Existing technologies and possible alternatives}\label{sec:technologies}
+
+Table~\ref{tab:options} demonstrates that prevention and reuse preserve product value, while recycling recovers materials when continued product use is no longer feasible.
+
+\begin{table}[!htbp]
+  \caption{Comparison of textile waste prevention, reuse, and recycling options}
+  \label{tab:options}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth}LL@{}}
+    \toprule
+    Option & Strength & Main limitation or requirement \\
+    \midrule
+    Prevention and durable design & Reduces waste generation & Requires design changes \\
+    Repair and reuse & Preserves product value & Depends on condition and demand \\
+    Mechanical recycling & Established physical treatment & Fibre shortening and blend limitations \\
+    Chemical recycling & Recovers selected polymers or monomers & Requires suitable feedstock and purification \\
+    Improved sorting & Increases feedstock purity & Equipment investment and identification accuracy \\
+    Residual treatment & Manages unsuitable fractions & Material value is lost \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.85\linewidth]{fig2_recycling_pathways.png}
+  \caption{Simplified material pathways for mechanical and chemical textile recycling}
+  \label{fig:recycling}
+\end{figure}
+
+Figure~\ref{fig:recycling} illustrates the two recycling pathways. Mechanical recycling retains fibres for further processing, whereas chemical recycling produces purified polymers or monomers that can be regenerated into secondary raw materials. Technology selection should prioritise feedstock compatibility, recovered-material quality and verified environmental performance rather than recycling throughput alone.
+
+\subsubsection{Regulations and waste-management requirements in the European Union}
+\label{sec:regulations}
+
+European textile waste management is governed by waste legislation, producer responsibility and sustainable product policies. Separate textile collection became mandatory for EU Member States from January 2025, while subsequent legislation established a common framework for textile and footwear extended producer responsibility (EPR) \parencite{eu2018wfd,eu2025wfd}.
+
+\begin{table}[!htbp]
+  \caption{Selected EU policy instruments relevant to textile waste management}
+  \label{tab:policy}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.36\linewidth}L@{}}
+    \toprule
+    Instrument & Requirement or policy objective \\
+    \midrule
+    Waste Framework Directive, as amended \parencite{eu2018wfd} & Separate textile collection required from 2025 \\
+    Directive (EU) 2025/1892 \parencite{eu2025wfd} & Framework for textile and footwear EPR, financing and sorting \\
+    Regulation (EU) 2024/1781 \parencite{eu2024espr} & Framework for product-specific durability, circularity and resource-efficiency requirements \\
+    EU Strategy for Sustainable and Circular Textiles (2022) \parencite{ec2022textiles} & Policy direction for sustainable products, reuse and recycling \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Table~\ref{tab:policy} distinguishes waste-management obligations from broader product-policy objectives. Separate collection supports recovery, EPR establishes producer-financing responsibilities, and ecodesign legislation provides a framework for improving product sustainability. These instruments do not establish a single universal textile recycling percentage target.
+
+Effective implementation additionally requires suitable sorting capacity, traceability, lawful waste shipment, emissions control and compliance with national regulations and permits. Regulatory compliance and technically appropriate recycling systems must therefore develop together.
+
+% ===========================================================================
+\authorsection{Objectives}{Yannik Neukom}
+% ===========================================================================
+
+This report examines how the Renewcell 1 facility chemically recycles cotton-rich textile waste into dissolving pulp (CIRCULOSE) for fibre-to-fibre textile production. The main objective is to evaluate the plant’s chemical recycling process and ramp-up performance during January–June 2023, identify the technical bottlenecks and industry barriers that led to Renewcell’s bankruptcy, and assess the market and regulatory conditions required for viable industrial-scale operation following its November 2026 restart under Circulose.
+
+\subsection{Research questions}
+
+To address the main objective, the report answers three specific research questions:
+
+\begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.8em, itemsep=0.5em, topsep=0.5em]
+  \item \textbf{Process and ramp-up performance:} How does the Ortviken plant chemically convert cotton-rich textile waste into dissolving pulp, and how did actual production output, prime-quality share, and delivery ratio compare with rated Stage 1 capacity (60,000 t/year) during January–June 2023?
+  \item \textbf{Technical bottlenecks and feedstock constraints:} Which process bottlenecks and feedstock quality requirements—such as shredding dust and the need for high-purity ($\geq$95\%) cotton feedstock—limited plant utilisation and output quality?
+  \item \textbf{Market barriers and conditions for viability:} What economic and structural factors led to Renewcell’s bankruptcy, and what market and regulatory conditions—such as brand commitments and EU textile legislation—are needed for industrial fibre-to-fibre recycling to operate sustainably at scale?
+\end{enumerate}
+
+\noindent Question 1 is addressed through the process and production analysis in the case study and technical sections; Question 2 links the plant’s Loop 1–3 operating constraints with textile-waste characteristics; and Question 3 is evaluated against market dynamics, EU policy instruments, and Circulose’s restart strategy.
+
+\subsection{System Boundary}\label{sec:boundary}
+
+The analysis applies a plant-gate-to-plant-gate system boundary centred on Stage 1 of the Ortviken facility, as shown in Figure~\ref{fig:boundary}:
+
+\begin{description}[leftmargin=1.8em, style=unboxed, itemsep=0.5em, topsep=0.5em]
+  \item[Included:] Incoming sorted, high-purity cotton-rich textile waste ($\geq$95\% cotton \parencite{canopy_renewcell}); mechanical shredding and accessory removal (Loop 1); alkaline swelling, dye removal, oxidative bleaching (O\textsubscript{2}/O\textsubscript{3}) for viscosity and degree-of-polymerisation (DP) control, and pulp recovery (Loop 2); industrial drying, quality classification, and baling into CIRCULOSE dissolving pulp (dissolving pulp has a cellulose content of >90\% \parencite{lindgren2019patent}; Loop 3); process utilities and chemicals (water, electricity, heat, NaOH, Na\textsubscript{2}S\textsubscript{2}O\textsubscript{4}, O\textsubscript{2}/O\textsubscript{3}); and plant-level residues (removed non-textile accessories, shredding dust, wastewater sent to treatment, and off-spec pulp).
+  \item[Excluded (contextual only):] Upstream waste generation, separate collection, transport, and sorting facilities; downstream pulp trading, man-made cellulosic fibre spinning (viscose and lyocell), yarn and garment manufacturing, retail, and consumer use. Upstream stages are discussed to explain feedstock purity and EU separate-collection requirements, while downstream stages provide context on pulp offtake and commercial demand.
+  \item[Temporal boundary:] The quantitative operating evaluation covers the January–June 2023 ramp-up period reported by Renewcell, whereas the bankruptcy and the restart under Circulose frame the strategic evaluation.
+\end{description}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig3_system_boundary.png}
+  \caption{System boundary of the Ortviken chemical textile recycling plant (Renewcell 1 / Circulose), showing included plant operations and excluded contextual stages.}
+  \label{fig:boundary}
+\end{figure}
+
+\subsection{Stakeholders}
+
+Industrial fibre-to-fibre recycling depends on coordinated decisions across the textile value chain. Table~\ref{tab:stakeholders} summarises the main stakeholders and their influence on the Ortviken plant.
+
+\begin{table}[!htbp]
+  \caption{Main stakeholders of the Ortviken chemical textile recycling system}
+  \label{tab:stakeholders}
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.28\linewidth}L@{}}
+    \toprule
+    \textbf{Stakeholder} & \textbf{Role and importance} \\
+    \midrule
+    \textbf{Households and consumers} & Generate post-consumer textile waste, determine participation in separate collection, and shape market demand for recycled-fibre garments. \\
+    \textbf{Municipalities} & Organise and oversee separate textile collection systems and local waste-management infrastructure. \\
+    \textbf{Textile waste suppliers and sorters} & Supply post-industrial scraps and sort discarded textiles into high-purity cotton-rich feedstock, directly determining feedstock availability, cost, and contamination levels. \\
+    \textbf{Renewcell / Circulose (plant operator)} & Own and operate the Ortviken plant, managing chemical processing, ramp-up bottlenecks, prime-grade pulp quality, and commercial contracts. \\
+    \textbf{Pulp traders and fibre producers} & Purchase and distribute CIRCULOSE dissolving pulp and spin it into viscose or lyocell fibres; their specifications and offtake volumes directly determine the plant’s delivery ratio. \\
+    \textbf{Textile brands and retailers} & Drive commercial pull through recycled-content commitments and long-term purchase agreements (critical to the November 2026 restart) and hold future EPR obligations. \\
+    \textbf{Investors and lenders} & Provide the capital needed to build industrial-scale capacity and bridge cash-flow gaps during ramp-up; financing constraints were decisive in Renewcell’s insolvency. \\
+    \textbf{Regulators (EU and national authorities)} & Set separate-collection mandates, textile EPR frameworks, ecodesign rules and environmental permits that help close the price gap with virgin pulp. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+As Table~\ref{tab:stakeholders} illustrates, the plant operator controls chemical processing but cannot secure commercial viability alone: Ortviken depends upstream on municipalities, collectors, and sorters for clean cotton-rich feedstock, and downstream on fibre producers, brands, and regulators to create reliable demand and competitive market conditions.
+
+% ===========================================================================
+\authorsection{Technology and current operation}{Norman Bürli}
+% ===========================================================================
+
+The textile recycling technology “Circulose” is a chemical recycling method, originally developed by Renewcell and now operated by Circulose. It is a fibre-to-fibre recycling method and requires a high purity cotton feedstock. After Stage 1, the plant in Ortviken is planned to be expanded in Stage 2 to a capacity of 120,000 t/year \parencite{renewcell2023directed}.
+
+\subsection{Technology}
+
+Renewcell uses a patented recycling technology. It breaks down used cotton and other cellulose-rich textiles and then transforms them into a biodegradable (so a natural product that degrades easily) raw material called CIRCULOSE pulp. From that pulp biodegradable virgin-quality viscose or lyocell textile fibres (so-called man-made cellulosic fibres) are produced. This is then spun into yarn by yarn producers \parencite{renewcell2023annual}.
+
+\subsection{Production}
+
+The plant started operation in August 2022 \parencite{renewcell2023annual} and reached a running capacity of 46\% in June of 2023. The outflow of recycled product was increasing over the months of the year 2023. The quality was increasing from an average of 78\% in January–April to 91\% in May (82\% overall for January–May) \parencite{renewcell2023directed}.
+
+Capacity usage of plant Stage 1 refers to the level of usage of the month compared to the theoretical usage in Stage 1 of 5,000 t/month.
+
+\begin{table}[!htbp]
+  % Numbered "T1" as in the Word original.
+  \renewcommand{\thetable}{T1}
+  \caption{Production data Renewcell plant January 2023 until the end of June 2023}
+  \label{tab:production}
+  \small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+    \toprule
+    Period & Production & Capacity & Prime & Prime & Delivered & Delivery \\
+           & (t)        & usage    & quality (t) & share & (t) & ratio \\
+    \midrule
+    January–May 2023     & 7,300       & 29\%    & 6,000       & 82\%          & 5,400       & 74\% \\
+    May 2023             & 2,300       & 46\%    & 2,100       & 91\%          & 2,000       & 87\% \\
+    June 2023 (forecast) & 2,200–2,400 & 44–48\% & 2,100–2,300 & $\approx$96\% & 2,200–2,400 & --   \\
+    \bottomrule
+  \end{tabular*}
+
+  \smallskip
+  {\footnotesize\raggedright Capacity usage: production compared to the Stage 1 capacity of 5,000\,t/month (25,000\,t for January–May). June values are forecasts published on 29 June 2023, when the plant was running at 46\% of capacity. Source: \parencite{renewcell2023directed}.\par}
+\end{table}
+
+So, looking at January–May 2023, they report to have a total production of recycled CIRCULOSE pulp of 7,300 tonnes in 5 months, and from that only 82\% was of prime quality, so about 6,000 tonnes. Out of the 7,300 tonnes, only 5,400 tonnes were delivered to clients. The delivery ratio from total production to the delivered quantity is only 74\%, as seen in Table~\ref{tab:production} \parencite{renewcell2023directed}.
+
+\subsection{Processing}
+
+The textile recycling process can be broken down into six steps, gathered mostly from the Renewcell patent \parencite{lindgren2019patent} and partly from two Renewcell documents and the Canopy paper \parencite{renewcell2023annual,renewcell2023directed,canopy_renewcell}. The plant itself consists of three production loops: Loop 1 (shredding), Loop 2 (bleaching) and Loop 3 (drying) \parencite{renewcell2023directed}. In our interpretation, Step 1 belongs to Loop 1, Steps 2--4 to Loop 2 and Step 5 to Loop 3.
+
+\processstep{Step 1: Mechanically disintegrate the textile}
+
+The prerequisite for the chemical treatment (Loop 2) is the shredding of the feedstock (according to the patent cotton, viscose, lyocell, rayon, or cellulose-containing blends, while the Ortviken plant uses high-purity cotton) into small pieces to increase the surface area so the chemicals can penetrate the material evenly.
+
+It is the least technical loop, but it was the main bottleneck in the first months of 2023. The problem was the unexpected amount of fine dust created while shredding the textiles \parencite{renewcell2023directed}. On 22 March 2023 a small fire broke out in the shredding area \parencite{renewcell2023annual}, which led to a 10-day production shortfall and an estimated 1–2-month delay in the ramp-up to full capacity \parencite{renewcell2023directed}. The sources do not state the cause of the fire, but we assume that the dust build-up in the shredding area contributed to it. The amount of dust was clearly not expected at first, but it caused major disruption to the ramp-up.
+
+\processstep{Step 2: Swell cellulose under reducing alkaline conditions}
+
+The fibres are treated in an aqueous NaOH bath (0.01–0.5 mol/L) with a reducing agent called “sodium dithionite” (Na\textsubscript{2}S\textsubscript{2}O\textsubscript{4}) at 0.01–0.25 mol/L. Swelling opens the fibre structure and makes the non-covalently bound dyes dissolve and wash out. According to the patent, the reducing agent also increases the yield, as the cellulose is only insignificantly degraded. This happens at a pH of 9–13.5 and a temperature of 50–100~°C \parencite{lindgren2019patent}. Dyes that are covalently bound to the cotton, such as the common reactive dyes, are not washed out in this step. Oxidative bleaching can break these dye–fibre bonds \parencite{dutta2026colour}, which is likely why the patent combines the reducing step with the oxygen/ozone bleaching in Step 3, achieving “excellent decolourization” \parencite{lindgren2019patent}.
+
+\processstep{Step 3: Bleach and reduce chain length}
+
+At least one oxidative bleaching step removes any remaining colour and reduces the cellulose degree of polymerisation (DP, the number of repeating glucose monomer units in a single cellulose polymer chain), so the downstream viscose solution filters cleanly and does not clog the spinneret nozzles.
+
+The alkaline oxygen bleaching happens at pH 9–13.5 and 60–120~°C for 20~min up to 24~h (in one embodiment 30–120~min, longer steps are called “aging”). The acidic ozone (O\textsubscript{3}) bleaching happens below pH 6, preferably between pH 1.5–5, but the mass should preferably be washed and dewatered to less than 66 wt.\% water if preceded by the alkaline step, to avoid alkaline carryover \parencite{lindgren2019patent}.
+
+\processstep{Step 4: Recover dissolving pulp}
+
+The bleached, viscosity-controlled cellulose is recovered as a pulp that resembles commercial dissolving pulp, ready for drying and baling. According to the patent, the material can also be filtered more easily \parencite{lindgren2019patent}.
+
+\processstep{Step 5: Drying}
+
+The prepared slurry is then dried using industrial driers. Both Loops 2 and 3 were performing according to expectations and had reached the expected capacity levels by mid-2023, while Loop 1 remained the bottleneck overall \parencite{renewcell2023directed}.
+
+\processstep{Step 6: Selling}
+
+The dried dissolving pulp is then sold to downstream fibre producers that spin the pulp into new fibres. This feeds back the recycled textiles into the value chain. This is an example of circular economy at scale. This step lies outside our system boundary (Section~\ref{sec:boundary}) and is described only for completeness.
+
+\subsection{Key takeaways}
+
+Chemical recycling beats simple dissolution. The raw cotton’s molecular weight, or rather the viscosity, is too high to dissolve and spin directly into viscose. That is why the chain length is cut in the bleaching step (Step 3).
+
+The Renewcell plant chose the alkaline/bleach chemistry as the lowest-cost alternative to more expensive specialised solvents like ionic liquids \parencite{lindgren2019patent}.
+
+% ===========================================================================
+\authorsection{Evaluation}{Norman Bürli}
+
+According to Renewcell, prime CIRCULOSE pulp is of virgin quality \parencite{renewcell2023annual,canopy_renewcell}, but the bottleneck at Ortviken was the low throughput of the shredding in Loop 1. While the share of prime quality was already high (82--91\%), the plant only reached 29\% of its capacity over January--May 2023, and only 74\% of the production was delivered \parencite{renewcell2023directed}.
+
+% ===========================================================================
+
+\subsection{Overall performance}
+
+The low output (29\% of capacity) and delivery ratio of the plant in its ramp-up phase were not high enough for a sustainable business case, despite the quality increasing. Renewcell struggled to stay afloat and ultimately had to file for bankruptcy. After the takeover, the plant in Ortviken started operation again in November 2026 under the name Circulose \parencite{canopy_renewcell,circulose2026resumes}.
+
+\subsection{Problems with the industry}
+
+The industry of recycled textiles is struggling due to the price gap between virgin pulp and recycled pulp. So long as there are no incentives to recycle textiles and make it financially attractive, and cheap labour countries inject massive amounts of new material into the market, it is very hard for any company to build a viable business case \parencite{duhoux2021study,canopy_renewcell}.
+
+Another issue is the requirement for high-quality feedstock. To achieve a high-quality output, which is needed for the fibre producers downstream, recyclers are forced to rely on expensive feedstocks. This drives up costs and makes competing on the global markets very hard \parencite{canopy_renewcell}.
+
+This is made even worse as the industry has moved to blended textiles, as in jeans that contain elastane. It is added for stretch and comfort, but that makes recycling of the cotton much harder, since your feedstock is now contaminated with small amounts of elastane \parencite{duhoux2021study,villar2024elastane}. So, in part the industry is also part of the problem and must change to make the whole circular economy work. And for that ultimately the consumers must change their behaviour as well, which is not an easy task.
+
+% ===========================================================================
+\authorsection{Conclusion}{Norman Bürli}
+% ===========================================================================
+
+All in all, the plant in Ortviken, Sundsvall, has shown a true potential of a circular textile industry but has faced many challenges. They are continuing to rework how the world treats textile waste and make a strong case for circular economy. Circulose restarted production only after locking in volume commitments from 16 fashion brands, to have a steady revenue stream and stay in business \parencite{circulose2026resumes}.
+
+They are pioneers and must be recognised as such. Since their business model cannot compete with the status quo, they must rely on EU regulations, such as the separate textile collection and the EPR schemes described in Section~\ref{sec:regulations}, or on a shift in consumer behaviour to remain viable in the future \parencite{euratex_epr}.
+
+\pagebreak
+% ===========================================================================
+\printbibliography
+% ===========================================================================
+
+\end{document}
