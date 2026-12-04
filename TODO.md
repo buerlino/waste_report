@@ -15,7 +15,6 @@ Review of the whole report against the sources. Each point is also a `% NOTE` co
 - [ ] **Conclusion:** "They are continuing to rework how the world treats textile waste…" and "They are pioneers and must be recognised as such" have no source and sound promotional. Cut? The press release says "16 brands", not "16 fashion brands".
 
 ### Arjun
-- [ ] **3.1, 3.3, 3.4.1, 3.4.2:** some generic sentences sound AI-written: "Effective textile waste management therefore requires…", "Table 2 shows that … are interconnected", "… are therefore essential for …", "Table 3 demonstrates that…", "… rather than recycling throughput alone", "… must therefore develop together". Cut them?
 - [ ] **Tables 2 and 3:** no source. Add `huygens2023` to the captions?
 - [ ] **Chapter 3:** never mentions Renewcell or the ≥95% cotton requirement. One linking sentence would help.
 
