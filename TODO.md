@@ -1,6 +1,26 @@
 # Renewcell report – pending points
 
-**Status (1 Dec 2026): all points done.**
+## Open points (4 Dec 2026)
+
+Review of the whole report against the sources. Each point is also a `% NOTE` comment in `main.tex` just above the paragraph, and an orange box in `main_changes.pdf`. Nothing in your sections has been changed. The report is at the 15-page limit, so cutting is better than adding.
+
+### Norman
+- [ ] **Evaluation intro (6):** the shredding is called the bottleneck without a time frame. With the Q3 data (5.2, 6.1), that was only true in the first half of 2023. Add "in the first half of 2023"?
+- [ ] **Overall performance (6.1), first paragraph:** reads as if the low output caused the bankruptcy, while the new text and Canopy say demand, timing and financing did. Soften?
+- [ ] **Problems with the industry (6.3):** "cheap labour countries inject massive amounts of new material" isn't in Canopy (Canopy blames cheap wood pulp and missing subsidies). Check Duhoux or reword.
+- [ ] **Step 6:** "This is an example of circular economy at scale" conflicts with 6.2 (<1% of EU waste). Delete?
+- [ ] **Step 3:** per the patent, pH 1.5–5 for ozone and the <66 wt.% dewatering are "one embodiment", not "preferably" / not tied to the alkaline step.
+- [ ] **Key takeaways:** the patent doesn't say ionic liquids are more expensive or that alkaline/bleach is the lowest-cost option. Another source or softer wording.
+- [ ] **Conclusion:** "They are continuing to rework how the world treats textile waste…" and "They are pioneers and must be recognised as such" have no source and sound promotional. Cut? The press release says "16 brands", not "16 fashion brands".
+
+### Arjun
+- [ ] **3.1, 3.3, 3.4.1, 3.4.2:** some generic sentences sound AI-written: "Effective textile waste management therefore requires…", "Table 2 shows that … are interconnected", "… are therefore essential for …", "Table 3 demonstrates that…", "… rather than recycling throughput alone", "… must therefore develop together". Cut them?
+- [ ] **Tables 2 and 3:** no source. Add `huygens2023` to the captions?
+- [ ] **Chapter 3:** never mentions Renewcell or the ≥95% cotton requirement. One linking sentence would help.
+
+---
+
+## Done (1 Dec 2026)
 
 Edit only `main.tex` (the Word file is outdated). Compile with `tectonic main.tex`.
 Claims that still need a source are marked `\needsource` in `main.tex` (red **[source?]** in the PDF).
