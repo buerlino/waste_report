@@ -9,6 +9,7 @@ Review of the whole report against the sources. Each point is also a `% NOTE` co
 - [ ] **Overall performance (6.1), first paragraph:** reads as if the low output caused the bankruptcy, while the new text and Canopy say demand, timing and financing did. Soften?
 - [ ] **Problems with the industry (6.3):** "cheap labour countries inject massive amounts of new material" isn't in Canopy (Canopy blames cheap wood pulp and missing subsidies). Check Duhoux or reword.
 - [ ] **Step 6:** "This is an example of circular economy at scale" conflicts with 6.2 (<1% of EU waste). Delete?
+- [ ] **Step 1:** "The sources do not state the cause of the fire": the Q3 report says it started in a shredding unit and a filter unit in the shredding area. Cite `renewcell2023q3` there; it supports the dust assumption.
 - [ ] **Step 3:** per the patent, pH 1.5–5 for ozone and the <66 wt.% dewatering are "one embodiment", not "preferably" / not tied to the alkaline step.
 - [ ] **Key takeaways:** the patent doesn't say ionic liquids are more expensive or that alkaline/bleach is the lowest-cost option. Another source or softer wording.
 - [ ] **Conclusion:** "They are continuing to rework how the world treats textile waste…" and "They are pioneers and must be recognised as such" have no source and sound promotional. Cut? The press release says "16 brands", not "16 fashion brands".
