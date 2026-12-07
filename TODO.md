@@ -17,6 +17,7 @@ Review of the whole report against the sources. Each point is also a `% NOTE` co
 ### Arjun
 - [ ] **Tables 2 and 3:** no source. Add `huygens2023` to the captions?
 - [ ] **Chapter 3:** never mentions Renewcell or the ≥95% cotton requirement. One linking sentence would help.
+- [ ] **Chapter 3, readability:** several sentences are very abstract, e.g. "Table 4 distinguishes waste-management obligations from broader product-policy objectives" and "Regulatory compliance and technically appropriate recycling systems must therefore develop together". Say more concretely what each table or rule means for textile recycling?
 
 ---
 
