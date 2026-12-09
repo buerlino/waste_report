@@ -2,11 +2,11 @@
 
 ## Done (9 Dec 2026)
 
-All `% NOTE` comments resolved and deleted from `main.tex`. Also: 6.1 paragraphs 2–3 merged into one paragraph that answers RQ3, 6.2 cut to about 250 words, necessity sweep and AI-writing check on our parts. Still 15 pages.
+All `% NOTE` comments resolved and deleted from `main.tex`. **Norman and Arjun: please check the changes to your text.** In `main_changes.pdf` they are orange, with the old wording struck through and an orange box giving the review note that asked for each change. Also: 6.1 paragraphs 2–3 merged into one paragraph that answers RQ3, 6.2 cut to about 250 words, necessity sweep and AI-writing check on our parts. Still 15 pages.
 
 ### Norman
 - [x] **Evaluation intro (6):** added "in the first half of 2023" to the shredding bottleneck; delivery ratio removed.
-- [x] **Overall performance (6.1), first paragraph:** now says the low output delayed revenue; delivery ratio removed. The next paragraph gives demand and the short runway as the causes.
+- [x] **Overall performance (6.1), first paragraph:** now says the low output delayed revenue; delivery ratio removed. The next paragraph gives weak demand and too little time for the value chain to adapt as the causes.
 - [x] **Problems with the industry (6.3):** reworded to Canopy (highly subsidised wood fibre at extraordinarily low prices, missing incentives); `duhoux2021study` dropped from that citation.
 - [x] **Step 6:** "circular economy at scale" sentence deleted.
 - [x] **Step 1:** replaced the "sources do not state the cause" sentence with the Q3 report fact (shredding unit and filter unit), cited `renewcell2023q3`.
