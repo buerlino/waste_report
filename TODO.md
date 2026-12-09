@@ -20,7 +20,6 @@ Review of the whole report against the sources. Each point is also a `% NOTE` co
 - [ ] **Chapter 3:** never mentions Renewcell or the ≥95% cotton requirement. One linking sentence would help.
 - [ ] **Chapter 3, readability:** several sentences are very abstract, e.g. "Table 4 distinguishes waste-management obligations from broader product-policy objectives" and "Regulatory compliance and technically appropriate recycling systems must therefore develop together". Say more concretely what each table or rule means for textile recycling?
 - [ ] **Table 1, Collection row (added 9 Dec):** 4.4 of 16 kg/person is about 27% collected (2020), but the same cell says "just under 15%" (2022). Both are EEA figures: the 4.4 kg includes textiles from businesses, the 15% is the capture rate for household textile waste. Keep only the 15% (85% ended up in mixed household waste, `eea2025circularity`)?
-- [ ] **Presentation, slide 3 (added 9 Dec):** "Chemical – Ortviken: dissolves cellulose". Ortviken turns the cotton into dissolving pulp; the fibre producer dissolves it later (JRC). Suggest "turns cellulose into dissolving pulp for new fibre of virgin quality".
 
 ---
 
