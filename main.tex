@@ -241,9 +241,9 @@ The objective of this report is to assess how the Renewcell 1 plant performed du
 \subsection{Research questions}
 
 \begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.8em, itemsep=0.5em, topsep=0.5em]
-  \item How does the Ortviken plant turn cotton-rich textile waste into dissolving pulp, and how close did it come to its Stage 1 capacity of 60,000 t/year in 2023? (Sections~5.2 and~5.3)
-  \item Which process bottleneck limited the output during the ramp-up, and how did the need for $\geq$95\% cotton affect feedstock supply and cost? (Sections~5.1, 5.3, 6.1 and~6.3)
-  \item Why did Renewcell go bankrupt, and which market and regulatory conditions does a plant of this kind require to operate viably at scale? (Sections~6.1, 6.3, 6.4 and~7)
+  \item How does the Ortviken plant turn cotton-rich textile waste into dissolving pulp, and how close did it come to its Stage 1 capacity of 60,000 t/year in 2023? (Sections~5.2, 5.3 and~6.2)
+  \item Which process bottleneck limited the output during the ramp-up, and how did the need for $\geq$95\% cotton affect feedstock supply and cost? (Sections~5.1, 5.3, 6.1--6.3)
+  \item Why did Renewcell go bankrupt, and which market and regulatory conditions does a plant of this kind require to operate viably at scale? (Sections~6.1--6.4 and~7)
 \end{enumerate}
 
 \subsection{System boundary}\label{sec:boundary}
@@ -405,13 +405,39 @@ The low output of the plant in its ramp-up phase (29\% of capacity) delayed reve
 
 The bankruptcy followed from weak demand and from too little time for the value chain to adapt to the new pulp. By autumn 2023 the shredding bottleneck had been reduced, and Renewcell stated that its achievable capacity was sufficient for break-even. From then on, demand limited the output (Section~5.2): in October 2023 production was kept below capacity because of low sales \parencite{renewcell2023q3}. According to Canopy, Renewcell had about four months at scale and prime specification before it faced significant cash pressure, while bringing a new pulp through the value chain takes 12--18 months, as each tier of the chain can only adjust its process once its supplier runs at specification. The pulp quality was not the issue, as one of the largest fibre producers described the fibre made from it as of excellent quality \parencite{canopy_renewcell}.
 
-\subsection{Environmental performance and scale}
+\subsection{Quantitative analysis}\label{sec:analysis}
 
-Renewcell's 2022 environmental figures cover the whole company and a year of testing and irregular operation, so they cannot be expressed per tonne of pulp. That year the company used 2,320 t of sorted textile waste, 528 t of process chemicals, 34.2 GWh of energy (99.1\% renewable) and 978 ML of water, and generated about 1,035 t of waste, mostly sent to energy recovery \parencite{renewcell2023annual}.
+This section calculates the main performance indicators of Renewcell 1 from its quarterly operating data for Q1--Q3 2023 (Table~\ref{tab:quarterly}), its Stage 1 design capacity of 60,000 t per year and literature values. Table~\ref{tab:analysis} shows each calculation and its result. Energy and water use per tonne and the textile-to-pulp yield cannot be calculated, because Renewcell's 2022 figures cover the whole company and a year of testing and irregular operation. That year the company used 2,320 t of sorted textile waste, 528 t of process chemicals, 34.2 GWh of energy (99.1\% renewable) and 978 ML of water, and generated about 1,035 t of waste, mostly sent to energy recovery \parencite{renewcell2023annual}.
 
-For one tonne of cotton waste, the JRC life-cycle assessment finds net climate savings for chemical recycling to pulp comparable to mechanical recycling but far below re-use, with the pulp replacing wood-based dissolving pulp 1:1. The benefit is smaller for cotton than for polyester or viscose, as the CO\textsubscript{2} from incinerating cotton is biogenic and not counted towards global warming. The JRC expects recycling to perform better with a greener energy mix \parencite{huygens2023}, such as Renewcell's. A 2017 study cited by Canopy, which predates the plant, gives an indicative 4 t of CO\textsubscript{2} avoided per tonne of CIRCULOSE compared with wood-based pulp \parencite{canopy2024casestudy}.
+\begin{table}[!htbp]
+  \caption{Quantitative analysis of Renewcell 1, Q1--Q3 2023}
+  \label{tab:analysis}
+  \small
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.37\linewidth}L@{}}
+    \toprule
+    Indicator & Calculation & Result \\
+    \midrule
+    Capacity use & production $\div$ capacity (15,000 t per quarter) & 22.6\% (Q1), 42.1\% (Q2), 50.4\% (Q3); 38.3\% overall \\
+    Prime-quality share & prime-quality pulp $\div$ production & 72.0\%, 94.3\%, 86.0\%; 86.3\% overall \\
+    Prime output relative to capacity & 14,894 t $\div$ 45,000 t & 33.1\% \\
+    Delivery ratio & delivered $\div$ production & 83.0\% \\
+    Ramp-up rate & (50.4\% $-$ 22.6\%) $\div$ 2 quarters & +13.9 percentage points per quarter \\
+    Annual output & 17,257 t $\times$ 12/9 & about 23,000 t \\
+    Share of EU textile waste & annual pulp output $\div$ 8 Mt incinerated or landfilled (2019) & 0.29\% actual; 0.75\% at Stage 1 and 1.5\% at Stage 2 capacity \\
+    Feedstock under contract & 140,000 t textile waste per year $\div$ 60,000 t pulp capacity & 2.3 \\
+    Avoided CO\textsubscript{2} (indicative) & 4 t CO\textsubscript{2} per t pulp $\times$ output & about 69,000 t in Q1--Q3 2023; 240,000 t per year at Stage 1 capacity \\
+    \bottomrule
+  \end{tabularx}
 
-The plant is also small compared to the waste stream. At full Stage 1 capacity, Ortviken would produce 60,000 t of pulp per year \parencite{renewcell2023directed}, about 0.75\% of the more than 8 Mt of post-consumer textiles incinerated or landfilled in the EU in 2019 \parencite{huygens2023}. The actual production of 17,257 t in Q1--Q3 2023 \parencite{renewcell2023q3} corresponds to about 23,000 t per year, or about 0.3\%; as the textile input exceeds the pulp output, the share of the waste stream is slightly higher. Only part of the waste meets the $\geq$95\% cotton requirement \parencite{canopy_renewcell}.
+  \smallskip
+  {\footnotesize\raggedright Data: production, prime quality and deliveries \parencite{renewcell2023q3}; capacities \parencite{renewcell2023directed}; feedstock contracts \parencite{renewcell2023annual}; EU waste stream \parencite{huygens2023}; CO\textsubscript{2} factor from a 2017 study cited by Canopy, made before the plant existed \parencite{canopy2024casestudy}.\par}
+\end{table}
+
+Over Q1--Q3 2023, only a third of the Stage 1 capacity left the plant as prime-quality pulp. If capacity use had kept rising by 13.9 percentage points per quarter, the plant would have reached full capacity after about 3.6 more quarters, around mid-2024. This projection is hypothetical, as Renewcell reduced production in October 2023 because of low sales \parencite{renewcell2023q3}, but even a steady ramp-up would only have reached full output after the bankruptcy in February 2024. The feedstock under contract was 2.3 times the Stage 1 pulp capacity, so its volume would only have been too small if the plant needed more than 2.3 t of textiles per tonne of pulp. Canopy instead names the higher price of almost pure cotton feedstock as the problem \parencite{canopy_renewcell}.
+
+Even at full Stage 1 capacity, the plant would divert only 0.75\% of the textiles incinerated or landfilled in the EU, and about 1.5\% after Stage 2. As the textile input exceeds the pulp output, the real share is slightly higher, but only part of the waste meets the $\geq$95\% cotton requirement \parencite{canopy_renewcell}.
+
+For one tonne of cotton waste, the JRC life-cycle assessment finds net climate savings for chemical recycling to pulp comparable to mechanical recycling but far below re-use, with the pulp replacing wood-based dissolving pulp 1:1. The benefit is smaller for cotton than for polyester or viscose, as the CO\textsubscript{2} from incinerating cotton is biogenic and not counted towards global warming. The JRC expects recycling to perform better with a greener energy mix \parencite{huygens2023}, such as Renewcell's.
 
 \subsection{Problems with the industry}
 
@@ -431,11 +457,10 @@ Outside the plant, municipalities and governments could support the aggregation 
 \authorsection{Conclusion}{Norman Bürli}
 % ===========================================================================
 
-The plant turns sorted, almost pure cotton waste into dissolving pulp in three loops: shredding, chemical treatment and bleaching, and drying. In Q1--Q3 2023 the plant produced 17,257 t of pulp, or 38\% of its Stage 1 capacity; capacity usage rose from 23\% in Q1 to 50\% in Q3, and 86\% of the output was of prime quality \parencite{renewcell2023q3}. Output was limited first by the shredding and, from mid-2023, by weak demand. The need for almost pure cotton made the feedstock more expensive \parencite{canopy_renewcell}. Even at full capacity, the plant would treat less than 1\% of the textile waste that is incinerated or landfilled in the EU.
+The plant turns sorted, almost pure cotton waste into dissolving pulp in three loops: shredding, chemical treatment and bleaching, and drying. In Q1--Q3 2023 the plant produced 17,257 t of pulp, or 38\% of its Stage 1 capacity; capacity usage rose from 23\% in Q1 to 50\% in Q3, and 86\% of the output was of prime quality \parencite{renewcell2023q3}. Only a third of the design capacity therefore left the plant as prime-quality pulp, and at the observed ramp-up rate full capacity would not have been reached before mid-2024 (Section~\ref{sec:analysis}). Output was limited first by the shredding and, from mid-2023, by weak demand. The need for almost pure cotton made the feedstock more expensive \parencite{canopy_renewcell}. Even at full capacity, the plant would treat less than 1\% of the textile waste that is incinerated or landfilled in the EU.
 
 Renewcell failed mainly because its cash ran out before its value chain had adapted to the new pulp. As the company focused only on the ready-to-wear apparel segment, it had no other market for its pulp. Canopy concludes that the bankruptcy was not caused by a flaw in the team or the technology \parencite{canopy_renewcell}. Viable operation at scale requires binding purchase commitments from brands before start-up, an affordable supply of almost pure cotton, and incentives that narrow the price gap with virgin pulp (Sections~6.3 and~6.4).
 
-\enlargethispage{\baselineskip}% keeps the last line of the Conclusion on the same page
 All in all, the plant in Ortviken, Sundsvall, has shown a true potential of a circular textile industry but has faced many challenges. Circulose restarted production only after locking in volume commitments from 16 brands, to have a steady revenue stream and stay in business \parencite{circulose2026resumes}. Since their business model cannot compete with the status quo, they must rely on EU regulations, such as the separate textile collection and the EPR schemes described in Section~\ref{sec:regulations}, or on a shift in consumer behaviour to remain viable in the future \parencite{euratex_epr}.
 
 \pagebreak
