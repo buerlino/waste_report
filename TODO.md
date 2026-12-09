@@ -1,25 +1,25 @@
 # Renewcell report – pending points
 
-## Open points (4 Dec 2026)
+## Done (9 Dec 2026)
 
-Review of the whole report against the sources. Each point is also a `% NOTE` comment in `main.tex` just above the paragraph, and an orange box in `main_changes.pdf`. Nothing in your sections has been changed. The report is at the 15-page limit, so cutting is better than adding.
+All `% NOTE` comments resolved and deleted from `main.tex`. Also: 6.1 paragraphs 2–3 merged into one paragraph that answers RQ3, 6.2 cut to about 250 words, necessity sweep and AI-writing check on our parts. Still 15 pages.
 
 ### Norman
-- [ ] **Evaluation intro (6):** the shredding is called the bottleneck without a time frame. With the Q3 data (5.2, 6.1), that was only true in the first half of 2023. Add "in the first half of 2023"?
-- [ ] **Overall performance (6.1), first paragraph:** reads as if the low output caused the bankruptcy, while the new text and Canopy say demand, timing and financing did. Soften?
-- [ ] **Problems with the industry (6.3):** "cheap labour countries inject massive amounts of new material" isn't in Canopy (Canopy blames cheap wood pulp and missing subsidies). Check Duhoux or reword.
-- [ ] **Step 6:** "This is an example of circular economy at scale" conflicts with 6.2 (<1% of EU waste). Delete?
-- [ ] **Step 1:** "The sources do not state the cause of the fire": the Q3 report says it started in a shredding unit and a filter unit in the shredding area. Cite `renewcell2023q3` there; it supports the dust assumption.
-- [ ] **Step 3:** per the patent, pH 1.5–5 for ozone and the <66 wt.% dewatering are "one embodiment", not "preferably" / not tied to the alkaline step.
-- [ ] **Key takeaways:** the patent doesn't say ionic liquids are more expensive or that alkaline/bleach is the lowest-cost option. Another source or softer wording.
-- [ ] **Conclusion:** "They are continuing to rework how the world treats textile waste…" and "They are pioneers and must be recognised as such" have no source and sound promotional. Cut? The press release says "16 brands", not "16 fashion brands".
-- [ ] **Production (5.2), Evaluation intro (6), 6.1 (added 9 Dec):** "only 74% delivered" reads as if a quarter of the pulp was lost. Deliveries lag behind production: over Q1–Q3 2023, 83% was delivered (Table 7). Drop "only" and leave the delivery ratio out of the argument in 6 and 6.1?
+- [x] **Evaluation intro (6):** added "in the first half of 2023" to the shredding bottleneck; delivery ratio removed.
+- [x] **Overall performance (6.1), first paragraph:** now says the low output delayed revenue; delivery ratio removed. The next paragraph gives demand and the short runway as the causes.
+- [x] **Problems with the industry (6.3):** reworded to Canopy (highly subsidised wood fibre at extraordinarily low prices, missing incentives); `duhoux2021study` dropped from that citation.
+- [x] **Step 6:** "circular economy at scale" sentence deleted.
+- [x] **Step 1:** replaced the "sources do not state the cause" sentence with the Q3 report fact (shredding unit and filter unit), cited `renewcell2023q3`.
+- [x] **Step 3:** pH 1.5–5 and the <66 wt.% dewatering now "in one embodiment"; link to the alkaline step removed.
+- [x] **Key takeaways:** now only says the plant uses alkaline/bleach chemistry instead of ionic liquids, and that per the patent other processes often use expensive chemicals.
+- [x] **Conclusion:** both promotional sentences cut, "16 brands", last two paragraphs merged.
+- [x] **Production (5.2), Evaluation intro (6), 6.1:** "only" dropped in 5.2; delivery ratio left out of 6 and 6.1.
 
 ### Arjun
-- [ ] **Tables 2 and 3:** no source. Add `huygens2023` to the captions?
-- [ ] **Chapter 3:** never mentions Renewcell or the ≥95% cotton requirement. One linking sentence would help.
-- [ ] **Chapter 3, readability:** several sentences are very abstract, e.g. "Table 4 distinguishes waste-management obligations from broader product-policy objectives" and "Regulatory compliance and technically appropriate recycling systems must therefore develop together". Say more concretely what each table or rule means for textile recycling?
-- [ ] **Table 1, Collection row (added 9 Dec):** 4.4 of 16 kg/person is about 27% collected (2020), but the same cell says "just under 15%" (2022). Both are EEA figures: the 4.4 kg includes textiles from businesses, the 15% is the capture rate for household textile waste. Keep only the 15% (85% ended up in mixed household waste, `eea2025circularity`)?
+- [x] **Tables 2 and 3:** `huygens2023` added to both captions.
+- [x] **Chapter 3:** one sentence on Renewcell's ≥95% cotton requirement added in 3.4.1 (`canopy_renewcell`).
+- [x] **Chapter 3, readability:** the two quoted sentences reworded to say what the rules mean for textile recycling.
+- [x] **Table 1, Collection row:** only the "just under 15%" figure kept (`eea2025circularity`); sentence on different reporting years removed from the text above the table.
 
 ---
 
