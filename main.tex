@@ -38,6 +38,9 @@
 \renewcommand{\floatpagefraction}{0.75}
 \setcounter{topnumber}{3}
 \setcounter{bottomnumber}{2}
+% no single lines of a paragraph left alone at the top or bottom of a page
+\widowpenalty=10000
+\clubpenalty=10000
 \setcounter{totalnumber}{4}
 
 % Bold heading for the process steps in 5.3 (not a numbered subchapter)
@@ -285,7 +288,6 @@ Renewcell depended on sorters for clean cotton feedstock and on traders, fibre p
   \end{tabularx}
 \end{table}
 
-\FloatBarrier
 % ===========================================================================
 \section{Technology and current operation}
 % ===========================================================================
