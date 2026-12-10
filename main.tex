@@ -396,7 +396,7 @@ The main cause was the lack of time. According to Canopy, Renewcell had about fo
 
 \subsection{Quantitative analysis and environmental performance}\label{sec:analysis}
 
-Table~\ref{tab:analysis} derives the main operational and commercial performance indicators of Renewcell 1 from the quarterly and October 2023 data to separate the plant's technical ramp-up from its downstream sales bottleneck.
+The Renewcell plant has proven that chemical textile recycling can work at a large scale. Despite the problems with the shredding in Loop 1, the plant raised its capacity usage from 23\% in Q1 to roughly 50\% in Q3 (Table~\ref{tab:quarterly}). The chemical process itself also proved reliable: Loops 2 and 3 had reached their expected capacity by mid-2023 \parencite{renewcell2023directed}, on average 86\% of the output was prime-quality pulp \parencite{renewcell2023q3}, and one of the largest fibre producers rated the fibre made from it as excellent \parencite{canopy_renewcell}.
 
 \begin{table}[!htbp]
   \caption{Quantitative performance analysis of Renewcell 1, Q1--Q3 and October 2023}
@@ -418,13 +418,15 @@ Table~\ref{tab:analysis} derives the main operational and commercial performance
   {\footnotesize\raggedright Data: quarterly and October production, prime quality, deliveries and end-user sell-through \parencite{renewcell2023q3}; Stage 1 capacity of 15,000\,t/quarter (5,000\,t/month) \parencite{renewcell2023directed}.\par}
 \end{table}
 
-The indicators quantify both halves of Renewcell's problem. Technically, capacity usage more than doubled from 23\% in Q1 to 50\% in Q3 (Table~\ref{tab:quarterly}) and prime-quality share averaged 86.3\%, showing that the chemical process worked at scale; however, off-spec output (2,363 t, or 13.7\%) and the shredding bottleneck meant prime pulp filled only one third (33.1\%) of Stage 1 capacity. Commercially, the 83.0\% delivery ratio masked weak end-user demand: direct deliveries to fibre producers dropped from 89.6\% in Q1 to 0\% in Q3 (16.3\% overall), and through October only about 29\% of prime pulp produced had reached fibre producers before deliveries fell to 6.3\% of output in October \parencite{renewcell2023q3}.
+The first issue was that Renewcell had not secured enough written contracts with downstream producers to take its output (Section~6.1). Even if the problems in Loop 1 had been solved and the plant had reached full capacity, much of the extra pulp would probably have gone into stock, as in October only 6\% of the production was delivered (see below). With its capital running low, Renewcell could not wait for demand to grow: the plant ran on specification for about four months, while bringing a new pulp through the value chain takes 12--18 months \parencite{canopy_renewcell}.
 
-Feedstock scope also limits what this process can absorb from the wider EU waste stream. Because Ortviken requires sorted waste with at least 95\% cotton \parencite{canopy_renewcell}, whereas cotton makes up about 34\% of EU post-consumer textiles and is frequently blended with polyester or elastane \parencite{huygens2023}, chemical cotton pulping cannot treat the majority of discarded textiles and can only complement waste prevention, reuse and recycling routes for synthetic or blended fibres.
+Table~\ref{tab:analysis} shows this in numbers. Prime quality was achieved (86.3\% on average) and most of the production was delivered (83\%), but the share of deliveries that went directly to fibre producers fell from 90\% in Q1 to 0\% in Q3. From January to October only about 29\% of the prime pulp reached fibre producers, and in October itself only 129\,t of the 2,043\,t produced (6\%) were delivered \parencite{renewcell2023q3}.
 
-Public environmental data for the plant remain incomplete. Renewcell's 2022 sustainability report covers the whole company during a year of commissioning and irregular operation, so steady-state energy use, water consumption and textile-to-pulp mass yield per tonne cannot be derived from it; the main usable operational indicator is that 99.1\% of the company's energy came from renewable sources \parencite{renewcell2023annual}.
+A technical issue is that the feedstock must contain at least 95\% cotton \parencite{canopy_renewcell}. This limits the possible inputs, since cotton makes up only about 34\% of EU post-consumer textiles \parencite{huygens2023}, and makes the feedstock more expensive, which makes it much harder to compete with producers of virgin pulp \parencite{canopy_renewcell}.
 
-For one tonne of cotton waste, the JRC life-cycle assessment finds net climate savings for chemical recycling to pulp comparable to mechanical recycling but far below re-use, assuming the pulp replaces wood-based dissolving pulp 1:1. The climate advantage over incineration is smaller for cotton than for polyester (or for viscose, which the JRC models with a fossil-carbon fraction), because CO\textsubscript{2} from incinerating pure cotton is biogenic and not counted towards global warming. The JRC expects chemical recycling to perform better with a greener energy mix \parencite{huygens2023}, which favours Ortviken's 99.1\% renewable energy supply.
+Environmentally, little information is available on the plant itself. Renewcell's 2022 sustainability report covers the whole company during commissioning, and 99.1\% of its energy came from renewable sources \parencite{renewcell2023annual}.
+
+According to the JRC life-cycle assessment, chemical recycling of cotton to pulp saves about as much CO\textsubscript{2} as mechanical recycling, but much less than simply reusing the clothes. The JRC also expects chemical recycling to perform better with a greener energy mix, which favours Ortviken's renewable energy supply. The drawback is that burning cotton waste releases CO\textsubscript{2} that the plants took up while growing, which the JRC does not count towards global warming. Compared with incineration, recycling cotton therefore saves less CO\textsubscript{2} than recycling synthetic fibres such as polyester, which release fossil CO\textsubscript{2} when burned \parencite{huygens2023}.
 
 \subsection{Problems with the industry}
 
@@ -464,5 +466,7 @@ The Ortviken plant showed that cotton waste can be recycled into virgin-quality 
 I used Google Gemini to search for literature on the Renewcell plant. The papers I found described the plant only in general terms, so the patent \parencite{lindgren2019patent} was the only detailed source on the process. I also used Gemini to help me understand the patent, and then wrote the process description in Section~5.3 in my own words.
 
 I first wrote my part in Word. Claude (Anthropic) then converted the Word document into LaTeX, corrected the grammar, suggested clearer wording and checked whether the claims match the cited sources. I checked every change one by one against the sources, using a version of the report in which all changes are marked, and kept only the changes I had verified.
+
+Section~6.2 and Table~\ref{tab:analysis} were first drafted by Claude, which calculated the indicators in Table~\ref{tab:analysis} from the production and delivery figures in the Q3 report. I then rewrote the text of Section~6.2 in my own words. Claude corrected the grammar and checked my claims against the cited sources, and I removed the claims that had no source.
 
 \end{document}
