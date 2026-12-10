@@ -40,9 +40,6 @@
 \setcounter{bottomnumber}{2}
 \setcounter{totalnumber}{4}
 
-% Chapter heading with the author's name right-aligned on the same line
-\newcommand{\authorsection}[2]{\section[#1]{#1\hfill{\normalfont\normalsize\itshape #2}}}
-
 % Bold heading for the process steps in 5.3 (not a numbered subchapter)
 \newcommand{\processstep}[1]{\par\noindent\textbf{#1}\par\nopagebreak}
 
@@ -75,7 +72,7 @@
     \textbf{Authors} & Norman Bürli \\
                      & Yannik Neukom \\
                      & Arjun Murali Ganesh \\[0.8em]
-    \textbf{Advisor} & Macarena Ruiz San Martin \\
+    \textbf{Lecturer} & Dr. Macarena San Martin Ruiz \\
   \end{tabular}\par}
 
   \vspace{1.5cm}
@@ -84,7 +81,7 @@
 \hypersetup{pageanchor=true}
 
 % ===========================================================================
-\authorsection{Introduction}{Norman Bürli}
+\section{Introduction}
 % ===========================================================================
 
 Re:NewCell AB (publ), called “Renewcell” or the “Company”, is a sustain-tech company that was founded in 2012 and filed for bankruptcy in February 2024. The Swedish-based company specialised in fibre-to-fibre textile recycling. In 2024 the company was taken over by the private equity firm Altor and now operates under the name “Circulose” \parencite{renewcell2023annual,canopy_renewcell,circulose2026resumes}.
@@ -92,7 +89,7 @@ Re:NewCell AB (publ), called “Renewcell” or the “Company”, is a sustain-
 The Renewcell 1 plant in Ortviken, Sundsvall, was the first industrial-scale production line for 100\% fibre-to-fibre chemical recycling of textiles of this kind in the world. One production line has a maximum capacity of 60,000 t/year of CIRCULOSE\textregistered{} dissolving pulp from sorted textile waste. That's about 5,000 t/month \parencite{renewcell2023directed}.
 
 % ===========================================================================
-\authorsection{General Context}{Yannik Neukom}
+\section{General Context}
 % ===========================================================================
 
 The textile industry follows a largely linear model: raw materials are extracted, processed into textile products, used and finally discarded. Although reuse and recycling systems exist, large quantities of discarded textiles never enter them, so their materials are lost and new products depend on virgin resources \parencite{huygens2023}.
@@ -106,7 +103,7 @@ The European Commission's Joint Research Centre (JRC) estimated that in 2019 app
 Fibre-to-fibre recycling turns used textiles back into new fibres. At industrial scale it depends on a steady supply of suitable feedstock and on buyers for the recycled material \parencite{canopy_renewcell}. Renewcell 1 converts cellulose-rich textile waste into a dissolving pulp called CIRCULOSE for regenerated fibres such as viscose and lyocell \parencite{renewcell2023annual}. The company went bankrupt about 18 months after the plant started, because it could not secure sufficient sales and financing during the ramp-up \parencite{canopy_renewcell}.
 
 % ===========================================================================
-\authorsection{Background \& current information}{Arjun Murali Ganesh}
+\section{Background \& current information}
 % ===========================================================================
 
 Textile waste can be divided into pre- and post-consumer waste. Pre-consumer waste is generally more homogeneous, whereas post-consumer waste contains mixed fibres, accessories, finishes and contamination, complicating recovery and recycling \parencite{huygens2023,eea2024management}.
@@ -233,7 +230,7 @@ Table~\ref{tab:policy} covers rules for discarded textiles and for new products.
 Effective implementation additionally requires suitable sorting capacity, traceability, lawful waste shipment, emissions control and compliance with national regulations and permits. Separate collection therefore only helps recycling if sorting and recycling capacity grows with it.
 
 % ===========================================================================
-\authorsection{Objectives}{Yannik Neukom}
+\section{Objectives}
 % ===========================================================================
 
 The objective of this report is to assess how the Renewcell 1 plant performed during its 2023 ramp-up, which bottlenecks limited its output, why Renewcell went bankrupt, and which market and regulatory conditions the plant requires to remain viable after its restart under Circulose in November 2026.
@@ -292,7 +289,7 @@ Renewcell depended on sorters for clean cotton feedstock and on traders, fibre p
 
 \FloatBarrier
 % ===========================================================================
-\authorsection{Technology and current operation}{Norman Bürli}
+\section{Technology and current operation}
 % ===========================================================================
 
 The textile recycling technology “Circulose” is a chemical recycling method, originally developed by Renewcell and now operated by Circulose. It is a fibre-to-fibre recycling method and requires a high purity cotton feedstock. After Stage 1, the plant in Ortviken is planned to be expanded in Stage 2 to a capacity of 120,000 t/year \parencite{renewcell2023directed}.
@@ -393,7 +390,7 @@ Chemical recycling beats simple dissolution. The raw cotton’s molecular weight
 The Renewcell plant uses alkaline/bleach chemistry instead of specialised solvents like ionic liquids. According to the patent, other recycling processes often use expensive chemicals \parencite{lindgren2019patent}.
 
 % ===========================================================================
-\authorsection{Evaluation}{Norman Bürli}
+\section{Evaluation}
 
 According to Renewcell, prime CIRCULOSE pulp is of virgin quality \parencite{renewcell2023annual,canopy_renewcell}, but the bottleneck at Ortviken was the low throughput of the shredding in Loop 1 in the first half of 2023. While the share of prime quality was already high (82--91\%), the plant only reached 29\% of its capacity over January--May 2023 \parencite{renewcell2023directed}.
 
@@ -451,7 +448,7 @@ The shredding in Loop 1 still needed further work in autumn 2023 \parencite{rene
 Outside the plant, municipalities and governments could support the aggregation and sorting of textiles to lower feedstock costs. Brands should convert non-binding letters of interest into firm purchase orders. Pulp that does not meet the specification during commissioning could be sold to other markets such as paper and packaging \parencite{canopy_renewcell}. EPR schemes and ecodesign requirements could also favour garments that are easier to recycle, for example with less elastane \parencite{eu2025wfd,eu2024espr}.
 
 % ===========================================================================
-\authorsection{Conclusion}{Norman Bürli}
+\section{Conclusion}
 % ===========================================================================
 
 The plant turns sorted, almost pure cotton waste into dissolving pulp in three loops: shredding, chemical treatment and bleaching, and drying. In Q1--Q3 2023 the plant produced 17,257 t of pulp, or 38\% of its Stage 1 capacity; capacity usage rose from 23\% in Q1 to 50\% in Q3, and 86\% of the output was of prime quality \parencite{renewcell2023q3}. Only a third of the Stage 1 capacity was therefore produced as prime-quality pulp (Section~\ref{sec:analysis}). Output was limited first by the shredding and, from autumn 2023, by weak demand. The need for almost pure cotton made the feedstock more expensive \parencite{canopy_renewcell}. Even at full capacity, the pulp output of the plant would equal less than 1\% of the textile waste that is incinerated or landfilled in the EU.
