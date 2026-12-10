@@ -465,23 +465,19 @@ The Ortviken plant showed that cotton waste can be recycled into virgin-quality 
 \section*{Declaration on the use of AI tools}
 % ===========================================================================
 
-\textbf{Norman Bürli}
-
-I used Google Gemini to search for literature on the Renewcell plant. The papers I found described the plant only in general terms, so the patent \parencite{lindgren2019patent} was the only detailed source on the process. I also used Gemini to help me understand the patent, and then wrote the process description in Section~5.3 in my own words.
-
-I first wrote my part in Word. Claude (Anthropic) then converted the Word document into LaTeX, corrected the grammar, suggested clearer wording and checked whether the claims match the cited sources. I checked every change one by one against the sources, using a version of the report in which all changes are marked, and kept only the changes I had verified.
-
-Section~6.2 and Table~\ref{tab:analysis} were first drafted by Claude, which calculated the indicators in Table~\ref{tab:analysis} from the production and delivery figures in the Q3 report. I then rewrote the text of Section~6.2 in my own words. Claude corrected the grammar and checked my claims against the cited sources, and I removed the claims that had no source.
-
-\medskip
-\textbf{Yannik Neukom}
-
-\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.28\linewidth}L@{}}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}L@{}}
   \toprule
-  AI tool & Use case \\
+  Section & AI tool & Use case \\
   \midrule
-  Claude and Gemini & Spelling, grammar and wording improvements; assistance with structuring and reviewing sections; source checking and verification of quantitative figures against the cited primary sources; assistance with Figure 3 creation.\\
+  4 & Claude and Gemini & Spelling, grammar and wording improvements; assistance with structuring and reviewing sections; checking claims and quantitative figures against the cited primary sources; assistance with Figure~\ref{fig:boundary} creation.\\
+  \addlinespace[4pt]
+  5 and 6 & Google Gemini & Literature search on the Renewcell plant; help with understanding the patent \parencite{lindgren2019patent}. The process description in Section~5.3 was written in our own words.\\
+  \addlinespace[4pt]
+  5 and 6 & Claude & Conversion of the Word draft into LaTeX; grammar corrections, wording suggestions and checking claims against the cited sources; first draft of Section~6.2 and calculation of the indicators in Table~\ref{tab:analysis} from the Q3 report. Section~6.2 was then rewritten in our own words, and claims without a source were removed.\\
   \bottomrule
 \end{tabularx}
+
+\smallskip
+All changes suggested by AI tools were verified one by one against the cited sources, using a version of the report with all changes marked.
 
 \end{document}
